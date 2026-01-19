@@ -1,0 +1,2 @@
+item_id,type,description,impact,likelihood,rating,mitigation,owner,review_date,status
+RI-001,Risk,"[Description]","[Impact]","Low/Med/High","[Rating]","[Mitigation]","[Owner]","YYYY-MM-DD","Open"
